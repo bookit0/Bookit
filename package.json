@@ -1,0 +1,44 @@
+{
+  "name": "book-it-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord betting competition bot with OCR screenshot validation and SportsGameOdds API integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "betting",
+    "sports",
+    "competition",
+    "ocr",
+    "validation",
+    "leaderboard",
+    "gambling"
+  ],
+  "author": {
+    "name": "AmirDev",
+    "url": "https://www.fiverr.com/amirdev_78"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "quick.db": "^9.1.7",
+    "axios": "^1.6.2",
+    "uuid": "^9.0.1",
+    "tesseract.js": "^5.0.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "bugs": {
+    "url": "https://www.fiverr.com/amirdev_78"
+  },
+  "homepage": "https://www.fiverr.com/amirdev_78"
+}
